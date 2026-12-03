@@ -67,7 +67,7 @@
             "open_issues": 872,
             "owner": "oobabooga",
             "repo": "textgen",
-            "stars": 47757,
+            "stars": 47760,
             "topics": []
           },
           "title": "oobabooga/text-generation-webui",
@@ -88,7 +88,7 @@
             "open_issues": 119,
             "owner": "KoboldAI",
             "repo": "KoboldAI-Client",
-            "stars": 3966,
+            "stars": 3964,
             "topics": []
           },
           "title": "KoboldAI/KoboldAI-Client",
@@ -141,11 +141,11 @@
                     "id": 612354784,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T05:16:00Z",
-                    "open_issues": 2741,
+                    "last_commit": "2026-12-03T10:17:46Z",
+                    "open_issues": 2755,
                     "owner": "ggml-org",
                     "repo": "llama.cpp",
-                    "stars": 136975,
+                    "stars": 137099,
                     "topics": [
                       "ggml"
                     ]
@@ -168,7 +168,7 @@
                     "open_issues": 772,
                     "owner": "nomic-ai",
                     "repo": "gpt4all",
-                    "stars": 77337,
+                    "stars": 77332,
                     "topics": [
                       "ai-chat",
                       "llm-inference"
@@ -188,11 +188,11 @@
                     "id": 422274596,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T09:37:19Z",
-                    "open_issues": 366,
+                    "last_commit": "2026-12-02T09:23:02Z",
+                    "open_issues": 362,
                     "owner": "hpcaitech",
                     "repo": "ColossalAI",
-                    "stars": 41431,
+                    "stars": 41430,
                     "topics": [
                       "ai",
                       "big-model",
@@ -373,7 +373,7 @@
             "open_issues": 186,
             "owner": "tatsu-lab",
             "repo": "stanford_alpaca",
-            "stars": 30213,
+            "stars": 30209,
             "topics": [
               "deep-learning",
               "instruction-following",
@@ -429,7 +429,7 @@
                 "open_issues": 25,
                 "owner": "Akegarasu",
                 "repo": "ChatGLM-webui",
-                "stars": 1872,
+                "stars": 1871,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:39.899Z"
@@ -485,7 +485,7 @@
                 "open_issues": 27,
                 "owner": "lich99",
                 "repo": "ChatGLM-finetune-LoRA",
-                "stars": 714,
+                "stars": 713,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:39.899Z"
@@ -525,7 +525,7 @@
             "open_issues": 608,
             "owner": "zai-org",
             "repo": "ChatGLM-6B",
-            "stars": 40824,
+            "stars": 40819,
             "topics": []
           },
           "title": "THUDM/ChatGLM-6B",
@@ -546,7 +546,7 @@
             "open_issues": 11,
             "owner": "bigscience-workshop",
             "repo": "xmtf",
-            "stars": 534,
+            "stars": 533,
             "topics": [
               "bloom",
               "bloomz",
@@ -603,7 +603,7 @@
             "open_issues": 5,
             "owner": "databrickslabs",
             "repo": "dolly",
-            "stars": 10804,
+            "stars": 10802,
             "topics": [
               "chatbot",
               "databricks",
@@ -632,7 +632,7 @@
                 "open_issues": 105,
                 "owner": "LianjiaTech",
                 "repo": "BELLE",
-                "stars": 8255,
+                "stars": 8253,
                 "topics": [
                   "bloom",
                   "chinese-nlp",
@@ -662,7 +662,7 @@
             "open_issues": 105,
             "owner": "LianjiaTech",
             "repo": "BELLE",
-            "stars": 8255,
+            "stars": 8253,
             "topics": [
               "bloom",
               "chinese-nlp",
@@ -715,7 +715,7 @@
             "open_issues": 4,
             "owner": "TavernAI",
             "repo": "TavernAI",
-            "stars": 124,
+            "stars": 125,
             "topics": [
               "ai-character",
               "ai-chatbot",
@@ -739,10 +739,10 @@
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-22T10:00:24Z",
-            "open_issues": 569,
+            "open_issues": 574,
             "owner": "SillyTavern",
             "repo": "SillyTavern",
-            "stars": 36292,
+            "stars": 36345,
             "topics": [
               "ai",
               "chat",
@@ -767,7 +767,7 @@
             "open_issues": 328,
             "owner": "h2oai",
             "repo": "h2ogpt",
-            "stars": 11918,
+            "stars": 11920,
             "topics": [
               "ai",
               "chatgpt",
@@ -803,7 +803,7 @@
             "open_issues": 162,
             "owner": "mlc-ai",
             "repo": "web-llm",
-            "stars": 19425,
+            "stars": 19432,
             "topics": [
               "chatgpt",
               "deep-learning",
@@ -875,7 +875,7 @@
             "open_issues": 30,
             "owner": "clue-ai",
             "repo": "ChatYuan",
-            "stars": 1859,
+            "stars": 1858,
             "topics": []
           },
           "title": "clue-ai/ChatYuan",
@@ -899,7 +899,7 @@
                 "open_issues": 244,
                 "owner": "OpenMOSS",
                 "repo": "MOSS",
-                "stars": 12391,
+                "stars": 12392,
                 "topics": [
                   "chatgpt",
                   "deep-learning",
@@ -925,7 +925,7 @@
             "open_issues": 244,
             "owner": "OpenMOSS",
             "repo": "MOSS",
-            "stars": 12391,
+            "stars": 12392,
             "topics": [
               "chatgpt",
               "deep-learning",
@@ -943,7 +943,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:55:00.673Z",
+    "last_updated": "2026-12-03T10:21:54.693Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of totally open alternatives to ChatGPT",
